@@ -30,12 +30,12 @@
 ## 📅 Next up
 
 <!-- EVENTS:START -->
-- **[AI Together](https://locarius.io/events/5199/ai-together)**  
-  Wed, Dec 2 · 3 PM
 - **[The Night Shift (Thursday Edition)](https://locarius.io/events/5344/the-night-shift-thursday-edition)**  
   Thu, Dec 3 · 6 PM
 - **[The Night Shift (Tuesday Edition)](https://locarius.io/events/5355/the-night-shift-tuesday-edition)**  
   Tue, Dec 8 · 6 PM
+- **[AI Together](https://locarius.io/events/5364/ai-together)**  
+  Wed, Dec 9 · 3 PM
 
 [See all events →](https://www.peiitalliance.com/events?utm_source=github&utm_medium=org_profile&utm_campaign=readme)
 <!-- EVENTS:END -->
