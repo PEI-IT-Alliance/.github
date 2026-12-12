@@ -30,12 +30,12 @@
 ## 📅 Next up
 
 <!-- EVENTS:START -->
-- **[The Foundry's End of Year Mixer](https://locarius.io/events/5342/the-foundrys-end-of-year-mixer)**  
-  Fri, Dec 11 · 4 PM
 - **[The Night Shift (Tuesday Edition)](https://locarius.io/events/5356/the-night-shift-tuesday-edition)**  
   Tue, Dec 15 · 6 PM
 - **[AI Together](https://locarius.io/events/5365/ai-together)**  
   Wed, Dec 16 · 3 PM
+- **[The Night Shift (Thursday Edition)](https://locarius.io/events/5346/the-night-shift-thursday-edition)**  
+  Thu, Dec 17 · 6 PM
 
 [See all events →](https://www.peiitalliance.com/events?utm_source=github&utm_medium=org_profile&utm_campaign=readme)
 <!-- EVENTS:END -->
