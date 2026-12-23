@@ -30,12 +30,12 @@
 ## 📅 Next up
 
 <!-- EVENTS:START -->
-- **[The Night Shift (Tuesday Edition)](https://locarius.io/events/5357/the-night-shift-tuesday-edition)**  
-  Tue, Dec 22 · 6 PM
 - **[AI Together](https://locarius.io/events/5366/ai-together)**  
   Wed, Dec 23 · 3 PM
 - **[The Night Shift (Thursday Edition)](https://locarius.io/events/5347/the-night-shift-thursday-edition)**  
   Thu, Dec 24 · 6 PM
+- **[The Night Shift (Tuesday Edition)](https://locarius.io/events/5358/the-night-shift-tuesday-edition)**  
+  Tue, Dec 29 · 6 PM
 
 [See all events →](https://www.peiitalliance.com/events?utm_source=github&utm_medium=org_profile&utm_campaign=readme)
 <!-- EVENTS:END -->
@@ -90,9 +90,9 @@
 ## 📰 From the Alliance
 
 <!-- NEWS:START -->
+- [Meet Yosef Mekonnen, a thoughtful, inquisitive AI-first developer](https://www.peiitalliance.com/news/meet-yosef-mekonnen?utm_source=github&utm_medium=org_profile&utm_campaign=readme) · Dec 23
 - [Meet Kerry Loughlin, connecting Veterinary Expertise to the World from PEI](https://www.peiitalliance.com/news/meet-kerry-loughlin?utm_source=github&utm_medium=org_profile&utm_campaign=readme) · Nov 17
 - [Meet Terry Smith, building with AI and finding lost treasures](https://www.peiitalliance.com/news/meet-terry-smith?utm_source=github&utm_medium=org_profile&utm_campaign=readme) · Oct 13
-- [Meet Vivian Beer, on a multi-faceted AI journey](https://www.peiitalliance.com/news/meet-vivian-beer?utm_source=github&utm_medium=org_profile&utm_campaign=readme) · Sep 21
 <!-- NEWS:END -->
 
 ## 🧭 Thinking about PEI?
