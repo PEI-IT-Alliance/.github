@@ -30,12 +30,12 @@
 ## 📅 Next up
 
 <!-- EVENTS:START -->
-- **[The Night Shift (Thursday Edition)](https://locarius.io/events/5348/the-night-shift-thursday-edition)**  
-  Thu, Dec 31 · 6 PM
 - **[The Night Shift (Tuesday Edition)](https://locarius.io/events/5359/the-night-shift-tuesday-edition)**  
   Tue, Jan 5 · 6 PM
 - **[AI Together](https://locarius.io/events/5368/ai-together)**  
   Wed, Jan 6 · 3 PM
+- **[The Night Shift (Thursday Edition)](https://locarius.io/events/5349/the-night-shift-thursday-edition)**  
+  Thu, Jan 7 · 6 PM
 
 [See all events →](https://www.peiitalliance.com/events?utm_source=github&utm_medium=org_profile&utm_campaign=readme)
 <!-- EVENTS:END -->
@@ -90,9 +90,9 @@
 ## 📰 From the Alliance
 
 <!-- NEWS:START -->
-- [Meet Yosef Mekonnen, a thoughtful, inquisitive AI-first developer](https://www.peiitalliance.com/news/meet-yosef-mekonnen?utm_source=github&utm_medium=org_profile&utm_campaign=readme) · Dec 23
-- [Meet Kerry Loughlin, connecting Veterinary Expertise to the World from PEI](https://www.peiitalliance.com/news/meet-kerry-loughlin?utm_source=github&utm_medium=org_profile&utm_campaign=readme) · Nov 17
-- [Meet Terry Smith, building with AI and finding lost treasures](https://www.peiitalliance.com/news/meet-terry-smith?utm_source=github&utm_medium=org_profile&utm_campaign=readme) · Oct 13
+- [Meet Yosef Mekonnen, a thoughtful, inquisitive AI-first developer](https://www.peiitalliance.com/news/meet-yosef-mekonnen?utm_source=github&utm_medium=org_profile&utm_campaign=readme) · Dec 23, 2026
+- [Meet Kerry Loughlin, connecting Veterinary Expertise to the World from PEI](https://www.peiitalliance.com/news/meet-kerry-loughlin?utm_source=github&utm_medium=org_profile&utm_campaign=readme) · Nov 17, 2026
+- [Meet Terry Smith, building with AI and finding lost treasures](https://www.peiitalliance.com/news/meet-terry-smith?utm_source=github&utm_medium=org_profile&utm_campaign=readme) · Oct 13, 2026
 <!-- NEWS:END -->
 
 ## 🧭 Thinking about PEI?
